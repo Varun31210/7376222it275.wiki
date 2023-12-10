@@ -13,6 +13,10 @@
 5.to print name and roll no using express
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/33dd39a0-bb8a-426e-947d-7a5e101cc143)
 
+6.installation of git
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/2fd35725-6f67-4040-885a-5e8c816d597f)
+
+
 
 
 
