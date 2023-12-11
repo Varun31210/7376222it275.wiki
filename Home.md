@@ -25,6 +25,8 @@ Assignment:
 DAY 2
 
 1.Installation of MongoDB:
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/0b500b2a-730d-46c2-a4a3-dd2094848ea6)
+
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/2bca112c-25d6-432c-9974-a5515f051484)
 
 2.executed :db.createCollection("first_collection_7376222IT275");
