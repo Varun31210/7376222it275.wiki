@@ -52,6 +52,10 @@ DAY 2
 9..
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/f9eccc6e-17d7-46d8-8df8-5222c56ed8ee)
 
+10..
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/f5b56428-4438-4b7e-a17c-81a4c9dbc4d3)
+
+
 
 
 
