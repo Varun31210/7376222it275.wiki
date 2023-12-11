@@ -42,6 +42,10 @@ DAY 2
 6.executed:npm install express mongoose cors --save
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/4e3ea167-8f30-46a6-964b-852aa5d7095b)
 
+7.....
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/90692e38-76e7-4ec6-b2b3-b13c2e392622)
+
+
 
 
 
