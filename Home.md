@@ -13,6 +13,7 @@
 5.to print name and roll no using express
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/33dd39a0-bb8a-426e-947d-7a5e101cc143)
 Assignment:
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/f4a1b59c-8ba6-4084-9ecb-53320ca2b81f)
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/85563d30-eef0-4e09-8537-3b7ae9834d30)
 
 
