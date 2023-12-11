@@ -22,6 +22,11 @@ Assignment:
 6.installation of git
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/2fd35725-6f67-4040-885a-5e8c816d597f)
 
+DAY 2
+
+Installation of MongoDB:
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/2bca112c-25d6-432c-9974-a5515f051484)
+
 
 
 
