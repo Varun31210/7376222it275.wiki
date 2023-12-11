@@ -9,7 +9,7 @@
 3.to print helloworld,name and roll no in node js.
 
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/77f30435-1bbd-4ae0-84f6-fb67c4aa133f)
-![image](https://github.com/Varun31210/7376222it275/assets/153415892/a8ac0fbc-167d-4222-bf12-c56871fc0e73)
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/932afa7e-980e-4973-8fb3-cff46afa87cb)
 
 4.to print name and roll no using angular
 
