@@ -49,6 +49,10 @@ DAY 2
 8.connected express to MongoDB
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/0e42770f-ad04-4781-b5d3-a4f95e9544c2)
 
+9..
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/f9eccc6e-17d7-46d8-8df8-5222c56ed8ee)
+
+
 
 
 
