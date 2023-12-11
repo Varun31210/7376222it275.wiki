@@ -33,6 +33,10 @@ DAY 2
 3.executed:db.first_collection_7376222IT275.insertOne({name:"Varun D",Reg_Number: "7376222IT275"});
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/756dc7e9-17d0-419c-b7f1-a4652a261401)
 
+4.executed:db.first_collection_7376222IT275.find()
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/678cca27-4d14-49ce-ba55-7ddebf586198)
+
+
 
 
 
