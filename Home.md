@@ -36,6 +36,10 @@ DAY 2
 4.executed:db.first_collection_7376222IT275.find()
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/678cca27-4d14-49ce-ba55-7ddebf586198)
 
+5.installation of postman
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/a058c939-0c05-4cb2-a280-27920f2ae5a7)
+
+
 
 
 
