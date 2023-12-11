@@ -30,6 +30,10 @@ DAY 2
 2.executed :db.createCollection("first_collection_7376222IT275");
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/f26c2dfd-f84c-4f47-a93b-0f5d704ce24b)
 
+3.executed:db.first_collection_7376222IT275.insertOne({name:"Varun D",Reg_Number: "7376222IT275"});
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/756dc7e9-17d0-419c-b7f1-a4652a261401)
+
+
 
 
 
