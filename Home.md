@@ -39,6 +39,10 @@ DAY 2
 5.installation of postman
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/a058c939-0c05-4cb2-a280-27920f2ae5a7)
 
+6.
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/cfcb54fb-2f33-43d0-84f7-94eb2d31044e)
+
+
 
 
 
