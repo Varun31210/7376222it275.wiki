@@ -39,8 +39,8 @@ DAY 2
 5.installation of postman
 ![image](https://github.com/Varun31210/7376222it275/assets/153415892/a058c939-0c05-4cb2-a280-27920f2ae5a7)
 
-6.
-![image](https://github.com/Varun31210/7376222it275/assets/153415892/cfcb54fb-2f33-43d0-84f7-94eb2d31044e)
+6.executed:npm install express mongoose cors --save
+![image](https://github.com/Varun31210/7376222it275/assets/153415892/4e3ea167-8f30-46a6-964b-852aa5d7095b)
 
 
 
